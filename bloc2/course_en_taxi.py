@@ -1,0 +1,11 @@
+prix = float(input("Entrez le prix de compteur: "))
+heure = int(input("Entrez  l'heures(0 a 23): " ))
+if prix < 0 or heure < 0 or heure > 23:
+    print("Erreur : prix ou heure invalide")
+
+elif heure >= 20 or heure < 6:
+    prix = prix * 1.5
+    print(f"À payer : {prix:.2f} DH")
+
+else:
+    print(f"À payer : {prix:.2f} DH")
